@@ -11,3 +11,6 @@ http://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html
 Creating New Item/Job :+1:  
 
 https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Repositories
+
+Java Auth
+https://wiki.jenkins-ci.org/display/JENKINS/Authenticating+scripted+clients
