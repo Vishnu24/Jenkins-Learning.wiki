@@ -14,3 +14,6 @@ https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Repositories
 
 Java Auth
 https://wiki.jenkins-ci.org/display/JENKINS/Authenticating+scripted+clients
+
+
+pyton https://python-jenkins.readthedocs.org/en/latest/
